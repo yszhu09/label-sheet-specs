@@ -1,0 +1,32 @@
+{
+  "id": "un-ghs-letter-4up",
+  "name": "UN GHS / OSHA HazCom 4-Up Secondary Container Sheet (3-1/2\" × 5\", US Letter)",
+  "compatibilityLabel": "Compatible with Avery® 5168 / 8168 / 60502 4-Up Chemical Label Sheets",
+  "compatibleCodes": [
+    "GHS-4UP",
+    "5168",
+    "8168",
+    "60502"
+  ],
+  "category": "ghs",
+  "paperStandard": "US_LETTER",
+  "shape": "rect",
+  "pageWidthMm": 215.9,
+  "pageHeightMm": 279.4,
+  "labelWidthMm": 88.9,
+  "labelHeightMm": 127,
+  "marginLeftMm": 12.7,
+  "marginTopMm": 12.7,
+  "gapHorizontalMm": 12.7,
+  "gapVerticalMm": 0,
+  "columns": 2,
+  "rows": 2,
+  "cornerRadiusMm": 2,
+  "notes": "2×2 US Letter secondary container chemical label sheet (3-1/2\" × 5\" = 88.9 × 127.0 mm with 1/2\" margins & center gutter).",
+  "labelsPerSheet": 4,
+  "pageWidthPt": 612,
+  "pageHeightPt": 792,
+  "labelWidthPt": 252,
+  "labelHeightPt": 360,
+  "disclaimer": "Independent community specification; Avery®, Dymo®, and Herma® are trademarks of their respective owners; not affiliated with or endorsed by them."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "un-ghs-4x6",
+  "name": "UN GHS / OSHA HazCom 4\" × 6\" Thermal Drum & Carton Label",
+  "compatibilityLabel": "4\"×6\" direct thermal / pigment inkjet stock for UN GHS Rev. 10 & OSHA HazCom 2012",
+  "compatibleCodes": [
+    "GHS-4x6",
+    "4x6"
+  ],
+  "category": "ghs",
+  "paperStandard": "THERMAL_ROLL",
+  "shape": "rect",
+  "pageWidthMm": 101.6,
+  "pageHeightMm": 152.4,
+  "labelWidthMm": 95.25,
+  "labelHeightMm": 146.05,
+  "marginLeftMm": 3.175,
+  "marginTopMm": 3.175,
+  "gapHorizontalMm": 0,
+  "gapVerticalMm": 0,
+  "columns": 1,
+  "rows": 1,
+  "cornerRadiusMm": 0,
+  "notes": "Single-label 4×6 in chemical container & transport GHS format (pair with red-border color printer or pre-printed diamond stock).",
+  "labelsPerSheet": 1,
+  "pageWidthPt": 288,
+  "pageHeightPt": 432,
+  "labelWidthPt": 270,
+  "labelHeightPt": 414,
+  "disclaimer": "Independent community specification; Avery®, Dymo®, and Herma® are trademarks of their respective owners; not affiliated with or endorsed by them."
+}

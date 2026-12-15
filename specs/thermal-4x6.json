@@ -1,0 +1,31 @@
+{
+  "id": "thermal-4x6",
+  "name": "4\" × 6\" Direct Thermal Shipping Roll (101.6 × 152.4 mm)",
+  "compatibilityLabel": "Compatible with Rollo, Zebra, Munbyn, Brother & Dymo® 4XL 4\"×6\" Stock",
+  "compatibleCodes": [
+    "4x6",
+    "100x150mm",
+    "4XL"
+  ],
+  "category": "thermal",
+  "paperStandard": "THERMAL_ROLL",
+  "shape": "rect",
+  "pageWidthMm": 101.6,
+  "pageHeightMm": 152.4,
+  "labelWidthMm": 95.25,
+  "labelHeightMm": 146.05,
+  "marginLeftMm": 3.175,
+  "marginTopMm": 3.175,
+  "gapHorizontalMm": 0,
+  "gapVerticalMm": 0,
+  "columns": 1,
+  "rows": 1,
+  "cornerRadiusMm": 0,
+  "notes": "Exact 288 × 432 pt portrait PDF for 203/300 DPI direct thermal printers with 1/8\" (3.175 mm) unprintable head clearance.",
+  "labelsPerSheet": 1,
+  "pageWidthPt": 288,
+  "pageHeightPt": 432,
+  "labelWidthPt": 270,
+  "labelHeightPt": 414,
+  "disclaimer": "Independent community specification; Avery®, Dymo®, and Herma® are trademarks of their respective owners; not affiliated with or endorsed by them."
+}

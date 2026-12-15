@@ -1,0 +1,30 @@
+{
+  "id": "dymo-30334",
+  "name": "2-1/4\" × 1-1/4\" Thermal Multi-Purpose Roll (57.15 × 31.75 mm)",
+  "compatibilityLabel": "Compatible with Dymo® 30334 / 57×32 mm FBA & Barcode Roll",
+  "compatibleCodes": [
+    "30334",
+    "57x32mm"
+  ],
+  "category": "thermal",
+  "paperStandard": "THERMAL_ROLL",
+  "shape": "rect",
+  "pageWidthMm": 57.15,
+  "pageHeightMm": 31.75,
+  "labelWidthMm": 53.975,
+  "labelHeightMm": 28.575,
+  "marginLeftMm": 1.5875,
+  "marginTopMm": 1.5875,
+  "gapHorizontalMm": 0,
+  "gapVerticalMm": 0,
+  "columns": 1,
+  "rows": 1,
+  "cornerRadiusMm": 0,
+  "notes": "Compact 2-1/4\" × 1-1/4\" (57.15 × 31.75 mm) thermal barcode/FBA roll with 1/16\" (1.5875 mm) edge margin.",
+  "labelsPerSheet": 1,
+  "pageWidthPt": 162,
+  "pageHeightPt": 90,
+  "labelWidthPt": 153,
+  "labelHeightPt": 81,
+  "disclaimer": "Independent community specification; Avery®, Dymo®, and Herma® are trademarks of their respective owners; not affiliated with or endorsed by them."
+}

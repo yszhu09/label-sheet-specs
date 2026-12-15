@@ -1,0 +1,31 @@
+{
+  "id": "herma-4278",
+  "name": "24-Up ISO A4 Address Labels (70.0 × 37.0 mm)",
+  "compatibilityLabel": "Compatible with Herma® 4278 / 4678 / 24-Up A4 Full-Bleed",
+  "compatibleCodes": [
+    "4278",
+    "4678",
+    "4453"
+  ],
+  "category": "address",
+  "paperStandard": "ISO_A4",
+  "shape": "rect",
+  "pageWidthMm": 210,
+  "pageHeightMm": 297,
+  "labelWidthMm": 70,
+  "labelHeightMm": 37,
+  "marginLeftMm": 0,
+  "marginTopMm": 0.5,
+  "gapHorizontalMm": 0,
+  "gapVerticalMm": 0,
+  "columns": 3,
+  "rows": 8,
+  "cornerRadiusMm": 0,
+  "notes": "Popular European 3×8 (24-up) zero-gutter DIN A4 address grid (3 × 70 = 210 mm, 8 × 37 + 2 × 0.5 = 297 mm).",
+  "labelsPerSheet": 24,
+  "pageWidthPt": 595.2756,
+  "pageHeightPt": 841.8898,
+  "labelWidthPt": 198.4252,
+  "labelHeightPt": 104.8819,
+  "disclaimer": "Independent community specification; Avery®, Dymo®, and Herma® are trademarks of their respective owners; not affiliated with or endorsed by them."
+}

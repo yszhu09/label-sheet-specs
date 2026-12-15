@@ -1,0 +1,30 @@
+{
+  "id": "dymo-30252",
+  "name": "1-1/8\" × 3-1/2\" Thermal Address Roll (28.6 × 88.9 mm)",
+  "compatibilityLabel": "Compatible with Dymo® 30252 / 11352 LabelWriter Address Roll",
+  "compatibleCodes": [
+    "30252",
+    "11352"
+  ],
+  "category": "thermal",
+  "paperStandard": "THERMAL_ROLL",
+  "shape": "rect",
+  "pageWidthMm": 88.9,
+  "pageHeightMm": 28.575,
+  "labelWidthMm": 84.836,
+  "labelHeightMm": 24.511,
+  "marginLeftMm": 2.032,
+  "marginTopMm": 2.032,
+  "gapHorizontalMm": 0,
+  "gapVerticalMm": 0,
+  "columns": 1,
+  "rows": 1,
+  "cornerRadiusMm": 0,
+  "notes": "Landscape 3.5\" × 1.125\" (88.9 × 28.575 mm) desktop thermal address roll with 0.08\" (2.032 mm) border clearance.",
+  "labelsPerSheet": 1,
+  "pageWidthPt": 252,
+  "pageHeightPt": 81,
+  "labelWidthPt": 240.48,
+  "labelHeightPt": 69.48,
+  "disclaimer": "Independent community specification; Avery®, Dymo®, and Herma® are trademarks of their respective owners; not affiliated with or endorsed by them."
+}

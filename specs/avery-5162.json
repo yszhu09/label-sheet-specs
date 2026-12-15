@@ -1,0 +1,32 @@
+{
+  "id": "avery-5162",
+  "name": "14-Up Address Labels (1-1/3\" × 4\", US Letter)",
+  "compatibilityLabel": "Compatible with Avery® 5162 / 8162 / 5262 / 5962",
+  "compatibleCodes": [
+    "5162",
+    "8162",
+    "5262",
+    "5962"
+  ],
+  "category": "address",
+  "paperStandard": "US_LETTER",
+  "shape": "rect",
+  "pageWidthMm": 215.9,
+  "pageHeightMm": 279.4,
+  "labelWidthMm": 101.6,
+  "labelHeightMm": 33.8666,
+  "marginLeftMm": 3.96875,
+  "marginTopMm": 21.1666,
+  "gapHorizontalMm": 4.7625,
+  "gapVerticalMm": 0,
+  "columns": 2,
+  "rows": 7,
+  "cornerRadiusMm": 1.6,
+  "notes": "2×7 multi-line address sheet (1-1/3\" = 33.8666 mm tall, 5/6\" = 21.1666 mm top/bottom margins).",
+  "labelsPerSheet": 14,
+  "pageWidthPt": 612,
+  "pageHeightPt": 792,
+  "labelWidthPt": 288,
+  "labelHeightPt": 95.9998,
+  "disclaimer": "Independent community specification; Avery®, Dymo®, and Herma® are trademarks of their respective owners; not affiliated with or endorsed by them."
+}

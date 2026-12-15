@@ -1,0 +1,31 @@
+{
+  "id": "herma-4270",
+  "name": "65-Up ISO A4 Mini Labels (38.1 × 21.2 mm)",
+  "compatibilityLabel": "Compatible with Herma® 4270 / Avery® L7651 (ISO A4)",
+  "compatibleCodes": [
+    "4270",
+    "L7651",
+    "J8651"
+  ],
+  "category": "return-micro",
+  "paperStandard": "ISO_A4",
+  "shape": "rect",
+  "pageWidthMm": 210,
+  "pageHeightMm": 297,
+  "labelWidthMm": 38.1,
+  "labelHeightMm": 21.2,
+  "marginLeftMm": 4.75,
+  "marginTopMm": 10.7,
+  "gapHorizontalMm": 2.5,
+  "gapVerticalMm": 0,
+  "columns": 5,
+  "rows": 13,
+  "cornerRadiusMm": 1.2,
+  "notes": "Verified DIN A4 5×13 mini/barcode label grid matching physical Herma® 4270 dimensions (4.75 mm left/right, 10.7 mm top/bottom, 2.5 mm column gap).",
+  "labelsPerSheet": 65,
+  "pageWidthPt": 595.2756,
+  "pageHeightPt": 841.8898,
+  "labelWidthPt": 108,
+  "labelHeightPt": 60.0945,
+  "disclaimer": "Independent community specification; Avery®, Dymo®, and Herma® are trademarks of their respective owners; not affiliated with or endorsed by them."
+}

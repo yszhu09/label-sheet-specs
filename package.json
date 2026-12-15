@@ -1,0 +1,60 @@
+{
+  "name": "label-sheet-specs",
+  "version": "1.0.0",
+  "description": "Zero-dependency millimeter and PostScript point (72 pt/in) label sheet & thermal roll specifications (Avery-compatible US Letter & ISO A4, Herma, DYMO, 4x6 thermal, Amazon FNSKU, UN GHS) with PDF coordinate helpers.",
+  "license": "MIT",
+  "author": "LabelPDF.app (https://labelpdf.app)",
+  "homepage": "https://labelpdf.app?utm_source=github&utm_medium=package&utm_campaign=label-sheet-specs",
+  "keywords": [
+    "label",
+    "labels",
+    "avery",
+    "5160",
+    "5163",
+    "5167",
+    "l7160",
+    "herma",
+    "dymo",
+    "thermal",
+    "fnsku",
+    "ghs",
+    "pdf",
+    "pdf-lib",
+    "postscript",
+    "millimeters",
+    "print-calibration"
+  ],
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js"
+    },
+    "./specs/*": "./specs/*"
+  },
+  "files": [
+    "dist",
+    "specs",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "clean": "rm -rf dist",
+    "build:esm": "tsc -p tsconfig.esm.json && node -e \"require('fs').writeFileSync('dist/esm/package.json', JSON.stringify({type:'module'},null,2)+'\\n')\"",
+    "build:cjs": "tsc -p tsconfig.cjs.json && node -e \"require('fs').writeFileSync('dist/cjs/package.json', JSON.stringify({type:'commonjs'},null,2)+'\\n')\"",
+    "build:types": "tsc -p tsconfig.types.json",
+    "build": "npm run clean && npm run build:esm && npm run build:cjs && npm run build:types",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "avery-8160",
+  "name": "30-Up Inkjet Address Labels (1\" × 2-5/8\", US Letter)",
+  "compatibilityLabel": "Compatible with Avery® 8160 (Inkjet equivalent of 5160)",
+  "compatibleCodes": [
+    "8160",
+    "5160",
+    "18160",
+    "8660"
+  ],
+  "aliasOf": "avery-5160",
+  "category": "address",
+  "paperStandard": "US_LETTER",
+  "shape": "rect",
+  "pageWidthMm": 215.9,
+  "pageHeightMm": 279.4,
+  "labelWidthMm": 66.675,
+  "labelHeightMm": 25.4,
+  "marginLeftMm": 4.7625,
+  "marginTopMm": 12.7,
+  "gapHorizontalMm": 3.175,
+  "gapVerticalMm": 0,
+  "columns": 3,
+  "rows": 10,
+  "cornerRadiusMm": 1.6,
+  "notes": "Identical physical die-cut geometry to avery-5160; stock coated for inkjet pigment/dye ink.",
+  "labelsPerSheet": 30,
+  "pageWidthPt": 612,
+  "pageHeightPt": 792,
+  "labelWidthPt": 189,
+  "labelHeightPt": 72,
+  "disclaimer": "Independent community specification; Avery®, Dymo®, and Herma® are trademarks of their respective owners; not affiliated with or endorsed by them."
+}

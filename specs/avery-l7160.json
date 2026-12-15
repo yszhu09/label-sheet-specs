@@ -1,0 +1,32 @@
+{
+  "id": "avery-l7160",
+  "name": "21-Up ISO A4 Address Labels (63.5 × 38.1 mm)",
+  "compatibilityLabel": "Compatible with Avery® L7160 / J8160 / Herma® 4615 (ISO A4)",
+  "compatibleCodes": [
+    "L7160",
+    "J8160",
+    "L7160-100",
+    "4615"
+  ],
+  "category": "address",
+  "paperStandard": "ISO_A4",
+  "shape": "rect",
+  "pageWidthMm": 210,
+  "pageHeightMm": 297,
+  "labelWidthMm": 63.5,
+  "labelHeightMm": 38.1,
+  "marginLeftMm": 7.25,
+  "marginTopMm": 15.15,
+  "gapHorizontalMm": 2.5,
+  "gapVerticalMm": 0,
+  "columns": 3,
+  "rows": 7,
+  "cornerRadiusMm": 2,
+  "notes": "Standard EU/UK 3×7 ISO A4 address sheet (7.25 mm left/right margins, 15.15 mm top/bottom margins, 2.5 mm gutters).",
+  "labelsPerSheet": 21,
+  "pageWidthPt": 595.2756,
+  "pageHeightPt": 841.8898,
+  "labelWidthPt": 180,
+  "labelHeightPt": 108,
+  "disclaimer": "Independent community specification; Avery®, Dymo®, and Herma® are trademarks of their respective owners; not affiliated with or endorsed by them."
+}

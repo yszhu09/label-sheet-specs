@@ -1,0 +1,31 @@
+{
+  "id": "avery-l7163",
+  "name": "14-Up ISO A4 Address Labels (99.1 × 38.1 mm)",
+  "compatibilityLabel": "Compatible with Avery® L7163 / J8163 (ISO A4)",
+  "compatibleCodes": [
+    "L7163",
+    "J8163",
+    "L7163-100"
+  ],
+  "category": "address",
+  "paperStandard": "ISO_A4",
+  "shape": "rect",
+  "pageWidthMm": 210,
+  "pageHeightMm": 297,
+  "labelWidthMm": 99.1,
+  "labelHeightMm": 38.1,
+  "marginLeftMm": 4.65,
+  "marginTopMm": 15.15,
+  "gapHorizontalMm": 2.5,
+  "gapVerticalMm": 0,
+  "columns": 2,
+  "rows": 7,
+  "cornerRadiusMm": 2,
+  "notes": "Standard EU/UK 2×7 ISO A4 parcel/address sheet (4.65 mm side margins, 2.5 mm center gutter).",
+  "labelsPerSheet": 14,
+  "pageWidthPt": 595.2756,
+  "pageHeightPt": 841.8898,
+  "labelWidthPt": 280.9134,
+  "labelHeightPt": 108,
+  "disclaimer": "Independent community specification; Avery®, Dymo®, and Herma® are trademarks of their respective owners; not affiliated with or endorsed by them."
+}

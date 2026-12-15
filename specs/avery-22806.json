@@ -1,0 +1,30 @@
+{
+  "id": "avery-22806",
+  "name": "12-Up Square Product Labels (2\" × 2\", US Letter)",
+  "compatibilityLabel": "Compatible with Avery® 22806 / 22816",
+  "compatibleCodes": [
+    "22806",
+    "22816"
+  ],
+  "category": "product",
+  "paperStandard": "US_LETTER",
+  "shape": "rect",
+  "pageWidthMm": 215.9,
+  "pageHeightMm": 279.4,
+  "labelWidthMm": 50.8,
+  "labelHeightMm": 50.8,
+  "marginLeftMm": 15.875,
+  "marginTopMm": 19.05,
+  "gapHorizontalMm": 15.875,
+  "gapVerticalMm": 12.7,
+  "columns": 3,
+  "rows": 4,
+  "cornerRadiusMm": 1.6,
+  "notes": "3×4 square QR jar lid, candle tin, and craft box sheet (5/8\" horizontal pitch, 1/2\" vertical pitch).",
+  "labelsPerSheet": 12,
+  "pageWidthPt": 612,
+  "pageHeightPt": 792,
+  "labelWidthPt": 144,
+  "labelHeightPt": 144,
+  "disclaimer": "Independent community specification; Avery®, Dymo®, and Herma® are trademarks of their respective owners; not affiliated with or endorsed by them."
+}
