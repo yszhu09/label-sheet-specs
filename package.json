@@ -5,6 +5,13 @@
   "license": "MIT",
   "author": "LabelPDF.app (https://labelpdf.app)",
   "homepage": "https://labelpdf.app?utm_source=github&utm_medium=package&utm_campaign=label-sheet-specs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yszhu09/label-sheet-specs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yszhu09/label-sheet-specs/issues"
+  },
   "keywords": [
     "label",
     "labels",
