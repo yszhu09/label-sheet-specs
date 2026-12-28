@@ -1,6 +1,9 @@
 # `label-sheet-specs`
 
-> Maintained by the team behind [LabelPDF.app](https://labelpdf.app?utm_source=github&utm_medium=readme&utm_campaign=label-sheet-specs) — free, zero-login, browser-local 1:1 vector PDF label generator.
+[![CI](https://github.com/yszhu09/label-sheet-specs/actions/workflows/ci.yml/badge.svg)](https://github.com/yszhu09/label-sheet-specs/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
+> Maintained by the team behind [LabelPDF.app](https://labelpdf.app) — free, zero-login, browser-local 1:1 vector PDF label generator.
 
 Zero-dependency TypeScript, ESM/CJS, and raw JSON specifications for physical label sheets, thermal rolls, Amazon FBA FNSKU grids, and UN GHS chemical container formats — exact to millimeters and PostScript points (`1 mm = 72 / 25.4 pt`).
 
@@ -114,7 +117,7 @@ pdf_y_pt  = (pageHeightMm - (y_mm + labelHeightMm)) * (72 / 25.4)
 - **Sign convention**:
   - If your test print lands **1.2 mm too far left**, apply `offsetXmm = +1.2` to push ink right.
   - If your test print lands **0.8 mm too low**, apply `offsetYmm = -0.8` to lift ink up.
-- Always print PDFs at **Actual Size (100% Scale)** — browser *"Fit to Printable Area"* introduces a ~95–97% cumulative vertical shrink that grows from Row 1 to Row 10. Need an instant 1:1 printable ruler test sheet? Generate one free at [labelpdf.app/printer-calibration](https://labelpdf.app/printer-calibration?utm_source=github&utm_medium=readme&utm_campaign=label-sheet-specs).
+- Always print PDFs at **Actual Size (100% Scale)** — browser *"Fit to Printable Area"* introduces a ~95–97% cumulative vertical shrink that grows from Row 1 to Row 10. Need an instant 1:1 printable ruler test sheet? Generate one free at [labelpdf.app/printer-calibration](https://labelpdf.app/printer-calibration).
 
 ---
 

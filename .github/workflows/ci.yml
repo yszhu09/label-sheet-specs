@@ -1,0 +1,62 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [20, 22]
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Build and run unit tests
+        run: npm test
+
+      - name: Verify ESM, CJS, and type exports
+        run: |
+          test -f dist/types/index.d.ts
+          test -f dist/esm/index.js
+          test -f dist/cjs/index.js
+          node --input-type=module -e "import { getSpec, LABEL_SHEET_SPECS } from './dist/esm/index.js'; if (LABEL_SHEET_SPECS.length < 18 || getSpec('5160')?.id !== 'avery-5160') process.exit(1);"
+          node -e "const pkg = require('./dist/cjs/index.js'); if (pkg.LABEL_SHEET_SPECS.length < 18 || pkg.getSpec('L7160')?.id !== 'avery-l7160') process.exit(1);"
+
+      - name: Verify npm tarball contents
+        run: |
+          PACK_JSON=$(npm pack --dry-run --json)
+          echo "$PACK_JSON"
+          node -e '
+            const data = JSON.parse(process.argv[1]);
+            const files = data[0].files.map((f) => f.path);
+            const required = ["LICENSE", "README.md", "package.json", "dist/esm/index.js", "dist/cjs/index.js", "dist/types/index.d.ts", "specs/index.json"];
+            for (const req of required) {
+              if (!files.includes(req)) {
+                console.error("Missing required file in tarball:", req);
+                process.exit(1);
+              }
+            }
+            const forbidden = files.filter((f) => f.startsWith("src/") || f.startsWith("tests/") || f.startsWith(".github/"));
+            if (forbidden.length > 0) {
+              console.error("Unexpected files in tarball:", forbidden);
+              process.exit(1);
+            }
+          ' "$PACK_JSON"
